@@ -1,0 +1,10 @@
+store_id,store_name,city,region,channel,opened_year,employees,floor_area_sqm
+1,Dundrum,Dublin,Leinster,Store,2014,34,1450
+2,Grafton Street,Dublin,Leinster,Store,2011,30,1100
+3,Cork City,Cork,Munster,Store,2015,28,1200
+4,Galway,Galway,Connacht,Store,2016,26,1000
+5,Limerick,Limerick,Munster,Store,2017,24,950
+6,Kilkenny,Kilkenny,Leinster,Store,2019,16,600
+7,Waterford,Waterford,Munster,Store,2018,18,700
+8,Athlone,Athlone,Leinster,Store,2020,14,550
+9,Online Shop,Online,National,Online,2016,22,0
